@@ -1,0 +1,68 @@
+/* Admin styles for Amr - Newsletters. */
+
+.amr-nl-admin .amr-nl-col-id {
+	width: 60px;
+}
+
+.amr-nl-admin .amr-nl-col-status {
+	width: 130px;
+}
+
+.amr-nl-admin .amr-nl-col-actions {
+	width: 150px;
+}
+
+.amr-nl-admin .amr-nl-empty {
+	padding: 18px;
+	color: #646970;
+}
+
+.amr-nl-admin .amr-nl-delete-form {
+	display: inline-block;
+	margin: 0 0 0 6px;
+}
+
+.amr-nl-admin .amr-nl-required {
+	color: #b32d2e;
+}
+
+/* Status badges. */
+.amr-nl-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.amr-nl-badge--confirmed {
+	background: #dcf2e5;
+	color: #1a7f37;
+}
+
+.amr-nl-badge--pending {
+	background: #fdf3d4;
+	color: #8a6d00;
+}
+
+.amr-nl-badge--unsubscribed {
+	background: #f0f0f1;
+	color: #646970;
+}
+
+/* Storage info box on the settings screen. */
+.amr-nl-storage-box {
+	max-width: 760px;
+	margin: 16px 0 8px;
+	padding: 12px 16px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.amr-nl-storage-box p {
+	margin: 6px 0;
+}

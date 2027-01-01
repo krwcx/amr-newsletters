@@ -1,0 +1,308 @@
+# Copyright (C) 2026 Amr Ali
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Amr - Newsletters 0.1.0\n"
+"Last-Translator: Amr Ali\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-05 12:00+0000\n"
+"Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
+"X-Domain: amr-newsletters\n"
+
+
+#. Plugin Name of the plugin
+#: amr-newsletters.php
+msgid "Amr - Newsletters"
+msgstr "Amr - النشرات البريدية"
+
+#. Description of the plugin
+#: amr-newsletters.php
+msgid "Minimal newsletters plugin. Collects email addresses via a shortcode with double opt-in confirmation, and lets you manage subscribers in the admin."
+msgstr "إضافة نشرات بريدية بسيطة. بتجمع الإيميلات عن طريق شورت كود بتأكيد"
+" مزدوج (double opt-in)، وبتسمحلك تدير المشتركين من لوحة التحكم."
+
+#. Author of the plugin
+#: amr-newsletters.php
+msgid "Amr Ali"
+msgstr "عمرو علي"
+
+#: admin/partials/amr-newsletters-admin-form.php:26
+msgid "Edit subscriber"
+msgstr "عدّل المشترك"
+
+#: admin/partials/amr-newsletters-admin-form.php:26
+#: admin/partials/amr-newsletters-admin-form.php:71
+msgid "Add subscriber"
+msgstr "أضف مشترك"
+
+#: admin/partials/amr-newsletters-admin-form.php:28
+msgid "Back to subscribers"
+msgstr "ارجع للمشتركين"
+
+#: admin/partials/amr-newsletters-admin-form.php:45
+#: admin/partials/amr-newsletters-admin-list.php:44
+msgid "Email"
+msgstr "الإيميل"
+
+#: admin/partials/amr-newsletters-admin-form.php:53
+#: admin/partials/amr-newsletters-admin-list.php:45
+msgid "Name"
+msgstr "الاسم"
+
+#: admin/partials/amr-newsletters-admin-form.php:61
+#: admin/partials/amr-newsletters-admin-list.php:46
+msgid "Created"
+msgstr "تاريخ الإضافة"
+
+#: admin/partials/amr-newsletters-admin-form.php:65
+msgid "Confirmed at"
+msgstr "اتأكد في"
+
+#: admin/partials/amr-newsletters-admin-form.php:71
+msgid "Update subscriber"
+msgstr "حدّث المشترك"
+
+#: admin/partials/amr-newsletters-admin-list.php:20
+#: includes/class-amr-newsletters-admin.php:65
+#: includes/class-amr-newsletters-admin.php:66
+msgid "Subscribers"
+msgstr "المشتركين"
+
+#: admin/partials/amr-newsletters-admin-list.php:21
+msgid "Add new"
+msgstr "أضف جديد"
+
+#. translators: %d: number of subscribers
+#: admin/partials/amr-newsletters-admin-list.php:34
+msgid "%d subscriber in total."
+msgid_plural "%d subscribers in total."
+msgstr[0] "مفيش مشتركين إجمالاً."
+msgstr[1] "%d مشترك إجمالاً."
+msgstr[2] "%d مشتركين إجمالاً."
+msgstr[3] "%d مشتركين إجمالاً."
+msgstr[4] "%d مشتركاً إجمالاً."
+msgstr[5] "%d مشترك إجمالاً."
+
+#: admin/partials/amr-newsletters-admin-list.php:43
+msgid "ID"
+msgstr "المعرّف"
+
+#: admin/partials/amr-newsletters-admin-list.php:47
+msgid "Confirmed"
+msgstr "متأكد"
+
+#: admin/partials/amr-newsletters-admin-list.php:48
+msgid "Actions"
+msgstr "إجراءات"
+
+#: admin/partials/amr-newsletters-admin-list.php:54
+msgid "No subscribers yet."
+msgstr "لسه مفيش مشتركين."
+
+#: admin/partials/amr-newsletters-admin-list.php:68
+msgid "Edit"
+msgstr "عدّل"
+
+#: admin/partials/amr-newsletters-admin-list.php:70
+msgid "Delete this subscriber?"
+msgstr "تحذف المشترك ده؟"
+
+#: admin/partials/amr-newsletters-admin-list.php:74
+msgid "Delete"
+msgstr "حذف"
+
+#: admin/partials/amr-newsletters-admin-settings.php:19
+msgid "Newsletter settings"
+msgstr "إعدادات النشرة البريدية"
+
+#. translators: %d: number of subscribers
+#: admin/partials/amr-newsletters-admin-settings.php:26
+msgid "Currently %d subscriber."
+msgid_plural "Currently %d subscribers."
+msgstr[0] "مفيش مشتركين حالياً."
+msgstr[1] "حالياً %d مشترك."
+msgstr[2] "حالياً %d مشتركين."
+msgstr[3] "حالياً %d مشتركين."
+msgstr[4] "حالياً %d مشتركاً."
+msgstr[5] "حالياً %d مشترك."
+
+#: admin/partials/amr-newsletters-admin-settings.php:35
+msgid "Download CSV"
+msgstr "نزّل CSV"
+
+#: admin/partials/amr-newsletters-admin-settings.php:42
+msgid "Sender"
+msgstr "المرسل"
+
+#: admin/partials/amr-newsletters-admin-settings.php:45
+msgid "From name"
+msgstr "اسم المرسل"
+
+#: admin/partials/amr-newsletters-admin-settings.php:51
+msgid "From email"
+msgstr "إيميل المرسل"
+
+#: admin/partials/amr-newsletters-admin-settings.php:54
+msgid "Use an address on your own domain to avoid spam filtering."
+msgstr "استخدم عنوان على الدومين بتاعك عشان تتجنب فلترة السبام."
+
+#: admin/partials/amr-newsletters-admin-settings.php:59
+msgid "Confirmation email"
+msgstr "إيميل التأكيد"
+
+#: admin/partials/amr-newsletters-admin-settings.php:62
+msgid "Subject"
+msgstr "الموضوع"
+
+#: admin/partials/amr-newsletters-admin-settings.php:68
+msgid "Body (HTML)"
+msgstr "المحتوى (HTML)"
+
+#: admin/partials/amr-newsletters-admin-settings.php:72
+msgid "Available placeholders:"
+msgstr "المتغيرات المتاحة:"
+
+#: admin/partials/amr-newsletters-admin-settings.php:79
+msgid "Messages"
+msgstr "الرسائل"
+
+#: admin/partials/amr-newsletters-admin-settings.php:82
+msgid "After signup (awaiting confirmation)"
+msgstr "بعد التسجيل (مستني التأكيد)"
+
+#: admin/partials/amr-newsletters-admin-settings.php:88
+msgid "After confirmation"
+msgstr "بعد التأكيد"
+
+#: admin/partials/amr-newsletters-admin-settings.php:94
+msgid "After unsubscribe"
+msgstr "بعد إلغاء الاشتراك"
+
+#: includes/class-amr-newsletters-admin.php:54
+#: includes/class-amr-newsletters-admin.php:55
+msgid "Newsletters"
+msgstr "النشرات البريدية"
+
+#: includes/class-amr-newsletters-admin.php:74
+#: includes/class-amr-newsletters-admin.php:75
+#: includes/class-amr-newsletters-admin.php:325
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: includes/class-amr-newsletters-admin.php:260
+#: includes/class-amr-newsletters-admin.php:348
+msgid "The requested subscriber could not be found."
+msgstr "مش لاقيين المشترك المطلوب."
+
+#: includes/class-amr-newsletters-admin.php:296
+msgid "You are not allowed to do this."
+msgstr "مش مسموحلك تعمل ده."
+
+#: includes/class-amr-newsletters-admin.php:305
+msgid "No subscribers file found."
+msgstr "مفيش ملف مشتركين."
+
+#: includes/class-amr-newsletters-admin.php:343
+msgid "Subscriber added."
+msgstr "المشترك اتضاف."
+
+#: includes/class-amr-newsletters-admin.php:344
+msgid "Subscriber updated."
+msgstr "المشترك اتحدّث."
+
+#: includes/class-amr-newsletters-admin.php:345
+msgid "Subscriber deleted."
+msgstr "المشترك اتحذف."
+
+#: includes/class-amr-newsletters-admin.php:346
+msgid "That email address is already subscribed."
+msgstr "الإيميل ده مشترك بالفعل."
+
+#: includes/class-amr-newsletters-admin.php:347
+#: includes/class-amr-newsletters-front.php:187
+#: includes/class-amr-newsletters-front.php:276
+msgid "Please enter a valid email address."
+msgstr "لو سمحت اكتب إيميل صالح."
+
+#: includes/class-amr-newsletters-front.php:28
+msgid "Enter your email address"
+msgstr "اكتب إيميلك"
+
+#: includes/class-amr-newsletters-front.php:29
+msgid "Subscribe"
+msgstr "اشترك"
+
+#: includes/class-amr-newsletters-front.php:56
+msgid "Your name"
+msgstr "اسمك"
+
+#: includes/class-amr-newsletters-front.php:57
+msgid "Your name (optional)"
+msgstr "اسمك (اختياري)"
+
+#: includes/class-amr-newsletters-front.php:62
+msgid "Email address"
+msgstr "الإيميل"
+
+#: includes/class-amr-newsletters-front.php:195
+#: includes/class-amr-newsletters-front.php:274
+msgid "You are already subscribed."
+msgstr "إنت مشترك بالفعل."
+
+#: includes/class-amr-newsletters-front.php:220
+msgid "We could not send the confirmation email. Please try again later."
+msgstr "مش قادرين نبعت إيميل التأكيد. لو سمحت جرّب تاني بعد شوية."
+
+#: includes/class-amr-newsletters-front.php:227
+#: includes/class-amr-newsletters-front.php:268
+msgid "We sent you a confirmation email. Please check your inbox."
+msgstr "بعتنا لك إيميل تأكيد. لو سمحت راجع الإنبوكس بتاعك."
+
+#: includes/class-amr-newsletters-front.php:253
+msgid "Dismiss"
+msgstr "اقفل"
+
+#: includes/class-amr-newsletters-front.php:278
+#: public/class-amr-newsletters-public.php:70
+msgid "Something went wrong. Please try again."
+msgstr "حصلت حاجة غلط. لو سمحت جرّب تاني."
+
+#: includes/class-amr-newsletters-settings.php:30
+msgid "Please confirm your subscription to"
+msgstr "لو سمحت أكّد اشتراكك في"
+
+#: includes/class-amr-newsletters-settings.php:32
+msgid "Thanks! Please check your inbox to confirm your subscription."
+msgstr "شكراً! راجع الإنبوكس بتاعك عشان تأكد اشتراكك."
+
+#: includes/class-amr-newsletters-settings.php:33
+msgid "Your subscription is confirmed. Thank you!"
+msgstr "اشتراكك اتأكد. شكراً لك!"
+
+#: includes/class-amr-newsletters-settings.php:34
+msgid "You have been unsubscribed."
+msgstr "تم إلغاء اشتراكك."
+
+#: includes/class-amr-newsletters-settings.php:44
+msgid "Hi,"
+msgstr "أهلاً،"
+
+#: includes/class-amr-newsletters-settings.php:45
+msgid "Please confirm your subscription to {site_name} by clicking the link below:"
+msgstr "لو سمحت أكّد اشتراكك في {site_name} بالضغط على اللينك اللي تحت:"
+
+#: includes/class-amr-newsletters-settings.php:46
+msgid "Confirm my subscription"
+msgstr "أكّد اشتراكي"
+
+#: includes/class-amr-newsletters-settings.php:47
+msgid "If you did not request this, you can safely ignore this email."
+msgstr "لو إنت ما طلبتش ده، تقدر تتجاهل الإيميل ده بأمان."
+
+#: includes/class-amr-newsletters-settings.php:48
+msgid "Unsubscribe"
+msgstr "إلغاء الاشتراك"
